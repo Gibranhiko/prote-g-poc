@@ -1,0 +1,16 @@
+{
+  "name": "poc-protg",
+  "private": true,
+  "packageManager": "npm@10.8.1",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build"
+  },
+  "devDependencies": {
+    "turbo": "latest"
+  }
+}
